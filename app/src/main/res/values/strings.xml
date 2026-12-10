@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFiBridge</string>
+    <string name="subtitle">Share your active Wi-Fi connection over Wi-Fi Direct + local HTTP/HTTPS proxy</string>
+    <string name="status_ready">Ready to share your Wi-Fi connection</string>
+    <string name="proxy_port_hint">Proxy Port (default 8282)</string>
+    <string name="start_bridge">Start Wi-Fi Bridge</string>
+    <string name="starting_bridge">Starting…</string>
+    <string name="stop_bridge">Stop Wi-Fi Bridge</string>
+    <string name="connect_other_device">Connect Another Device</string>
+    <string name="label_ssid">Wi-Fi Direct Network Name (SSID)</string>
+    <string name="label_password">Password</string>
+    <string name="label_proxy_host">Proxy Hostname (IP)</string>
+    <string name="label_proxy_port">Proxy Port</string>
+    <string name="copy_password">Copy Password</string>
+    <string name="copy_proxy">Copy Proxy</string>
+    <string name="active_connections">Active proxy tunnels: %1$d</string>
+    <string name="client_instructions">On the other device, connect to the Wi-Fi network above, then set Wi-Fi Proxy to Manual with the Hostname and Port shown here.</string>
+</resources>
